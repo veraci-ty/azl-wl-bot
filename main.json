@@ -2884,6 +2884,31 @@
       "specialer": true,
       "nameaddition": true
     },
+    "148097429": {
+      "tagText": ", The Eternal Sleeper",
+      "tagColor": [
+        [
+          0,
+          11,
+          6,
+          26
+        ],
+        [
+          0.5,
+          41,
+          16,
+          79
+        ],
+        [
+          1,
+          113,
+          56,
+          181
+        ]
+      ],
+      "specialer": true,
+      "nameaddition": true
+    },
     "150284119": {
       "tagText": "The Dummy guy,",
       "tagColor": [
