@@ -4683,6 +4683,30 @@
         ]
       ],
       "specialer": true
+    },
+    "7348587989": {
+      "tagText": "(The Bronze Slayer)",
+      "tagColor": [
+        [
+          0,
+          255,
+          25,
+          48
+        ],
+        [
+          0.5,
+          190,
+          0,
+          20
+        ],
+        [
+          1,
+          100,
+          0,
+          0
+        ]
+      ],
+      "specialer": true
     }
   },
   "commentators": {
