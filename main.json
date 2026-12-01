@@ -4402,6 +4402,24 @@
       "specialer": true,
       "nameaddition": true
     },
+    "4264776952": {
+      "tagText": "😼",
+      "tagColor": [
+        [
+          0,
+          255,
+          255,
+          255
+        ],
+        [
+          1,
+          255,
+          255,
+          255
+        ]
+      ],
+      "specialer": false
+    },
     "5077795305": {
       "tagText": "<font face=\"Arcade\">, Vanguard of Armageddon</font>",
       "tagColor": [
