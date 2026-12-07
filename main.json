@@ -4307,23 +4307,22 @@
       "specialer": false
     },
     "2527751273": {
-      "tagText": ", Child of War",
+      "tagText": "Hero of Hell",
       "tagColor": [
         [
           0,
-          242,
-          231,
-          88
+          153,
+          0,
+          0
         ],
         [
           1,
-          122,
-          183,
-          65
+          153,
+          0,
+          0
         ]
       ],
-      "specialer": true,
-      "nameaddition": true
+      "specialer": true
     },
     "2540835076": {
       "tagText": "The God of Fear and Hunger,",
