@@ -3519,6 +3519,25 @@
       ],
       "specialer": false
     },
+    "645900651": {
+      "tagText": "Katsahaku no Ko",
+      "tagColor": [
+        [
+          0,
+          240,
+          230,
+          170
+        ],
+        [
+          1,
+          240,
+          230,
+          170
+        ]
+      ],
+      "specialer": true,
+      "nameaddition": true
+    },
     "662417482": {
       "tagText": ", Azure Latch's Dancer",
       "tagColor": [
