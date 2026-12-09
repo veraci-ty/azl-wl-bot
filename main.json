@@ -4172,28 +4172,29 @@
       "specialer": true
     },
     "1931203237": {
-      "tagText": "The Lord Of Mysteries,",
+      "tagText": "Key Of Star,",
       "tagColor": [
         [
           0,
-          3,
-          3,
-          3
+          132,
+          180,
+          246
         ],
         [
           0.5,
-          252,
-          211,
-          121
+          255,
+          255,
+          255
         ],
         [
           1,
-          3,
-          3,
-          3
+          132,
+          180,
+          246
         ]
       ],
-      "specialer": true
+      "specialer": true,
+      "nameaddition": true
     },
     "1941400999": {
       "tagText": "The Blackhearted Princess,",
