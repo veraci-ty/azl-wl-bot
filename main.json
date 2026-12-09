@@ -3520,13 +3520,13 @@
       "specialer": false
     },
     "645900651": {
-      "tagText": "Katsahaku no Ko",
+      "tagText": ", Katsahaku no Ko",
       "tagColor": [
         [
           0,
-          240,
-          230,
-          170
+          0,
+          0,
+          0
         ],
         [
           1,
