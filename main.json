@@ -3567,23 +3567,22 @@
       "specialer": false
     },
     "645900651": {
-      "tagText": ", Katsahaku no Ko",
+      "tagText": "Grand Itinéraire",
       "tagColor": [
         [
           0,
-          240,
-          230,
-          170
+          185,
+          235,
+          245
         ],
         [
           1,
-          255,
-          255,
-          255
+          125,
+          180,
+          210
         ]
       ],
-      "specialer": true,
-      "nameaddition": true
+      "specialer": true
     },
     "662417482": {
       "tagText": ", Azure Latch's Dancer",
