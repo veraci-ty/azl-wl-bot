@@ -3567,7 +3567,7 @@
       "specialer": false
     },
     "645900651": {
-      "tagText": "Grand Itinéraire",
+      "tagText": ", Grand Itinéraire",
       "tagColor": [
         [
           0,
@@ -3582,7 +3582,8 @@
           210
         ]
       ],
-      "specialer": true
+      "specialer": true,
+      "nameaddition": true
     },
     "662417482": {
       "tagText": ", Azure Latch's Dancer",
