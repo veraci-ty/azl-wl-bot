@@ -4884,19 +4884,19 @@
       "nameaddition": true
     },
     "8651277689": {
-      "tagText": "Life After The Party",
+      "tagText": "Ruler Of The Stage",
       "tagColor": [
         [
           0,
-          0,
-          0,
-          0
+          255,
+          245,
+          184
         ],
         [
           1,
           255,
-          255,
-          255
+          251,
+          227
         ]
       ],
       "specialer": true
