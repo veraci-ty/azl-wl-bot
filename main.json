@@ -3766,6 +3766,30 @@
       "specialer": true,
       "nameaddition": true
     },
+    "1443256227": {
+      "tagText": "[The Hallowed]",
+      "tagColor": [
+        [
+          0,
+          37,
+          11,
+          64
+        ],
+        [
+          0.5,
+          109,
+          53,
+          143
+        ],
+        [
+          1,
+          149,
+          62,
+          179
+        ]
+      ],
+      "specialer": true
+    },
     "1463007795": {
       "tagText": "Fallen NightReigner,",
       "tagColor": [
